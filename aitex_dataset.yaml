@@ -1,0 +1,16 @@
+names:
+  0: '002'
+  1: '010'
+  2: 019
+  3: '023'
+  4: '027'
+  5: '030'
+  6: '006'
+  7: '016'
+  8: '022'
+  9: '025'
+  10: 029
+  11: '036'
+path: D:\Python\python\biyesheji4\datasets\AITEX_YOLO
+train: images/train
+val: images/val
